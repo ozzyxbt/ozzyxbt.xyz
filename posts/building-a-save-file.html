@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building a website like a save file · ozzyxbt</title>
+<meta name="description" content="Sprites from strings, chiptune in the browser, zero frameworks.">
+<meta name="theme-color" content="#06050d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Building a website like a save file · ozzyxbt">
+<meta property="og:description" content="Sprites from strings, chiptune in the browser, zero frameworks.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="post" data-root=".." data-slug="building-a-save-file">
+<canvas id="bg" aria-hidden="true"></canvas>
+<main id="main">
+  <article class="win">
+    <header class="win-title"><span id="post-no">LOG</span><span class="glyph" data-cipher="log entry"></span><span class="dots"><i></i><i></i><i></i></span></header>
+    <div class="win-body">
+      <div class="post-head">
+        <h1>Building a website like a save file</h1>
+        <div class="post-meta" id="post-meta"></div>
+      </div>
+      <div class="prose">
+        <p>This site is deliberately small: three HTML pages, one stylesheet, three scripts. No build step, no framework, no bundler. Here is how the fun parts work.</p>
+        <h2>Sprites from strings</h2>
+        <p>Every creature is written as the <em>left half</em> of a 16×16 grid, one character per pixel. The renderer mirrors each row, so symmetry comes for free:</p>
+        <pre><code>blob: [
+  "........",
+  ".......k",   // k = outline
+  "......ky",   // y = antenna light
+  "....kccc",   // c = body
+  "..kcckcc",   // eyes
+  ...
+]</code></pre>
+        <p>The canvas is only 16 pixels wide; CSS scales it up with <code>image-rendering: pixelated</code> so it stays crisp at any size.</p>
+        <h2>Chiptune in the browser</h2>
+        <p>The BGM is not an audio file. It is a 64-step sequence played through the Web Audio API: a 25% pulse wave for the lead (with a little echo), a triangle bass, and filtered noise for drums.</p>
+        <h2>The city never sleeps</h2>
+        <p>The background is a low-resolution canvas: twinkling stars, diagonal neon rain and a procedurally generated skyline whose windows flicker on and off. Every refresh builds a different city.</p>
+        <h2>Writing new entries</h2>
+        <p>Copy a file in <code>/posts</code>, change the text, then add one line to <code>data.js</code>. That is the whole CMS.</p>
+      </div>
+      <nav class="post-nav" id="post-nav" aria-label="More entries"></nav>
+    </div>
+  </article>
+</main>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/sprites.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
