@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ink over pixels · ozzyxbt</title>
+<meta name="description" content="From neon pixel art to black-and-white manga panels, built with plain CSS.">
+<meta name="theme-color" content="#fbfaf6">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ink over pixels · ozzyxbt">
+<meta property="og:description" content="From neon pixel art to black-and-white manga panels, built with plain CSS.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="post" data-root=".." data-slug="ink-over-pixels">
+<main class="wrap">
+  <article>
+    <div class="page">
+      <header class="panel post-head tone-fade">
+        <span class="ep" id="ep" lang="ja">第2話</span>
+        <h1>Ink over pixels</h1>
+        <div class="post-meta" id="post-meta"></div>
+      </header>
+    </div>
+    <div class="prose">
+      <p>The first version of this site was neon pixel art: a skyline, a chiptune, a boot screen. Fun, but loud. This one is two colors: ink and paper. Less to look at, more to read.</p>
+      <h2>Panels are just borders</h2>
+      <p>Every panel is a box with a thick black border, laid out on a 12-column grid with a fixed gutter. That gutter is what makes a page read like a manga page instead of a dashboard.</p>
+      <pre><code>.page  { display: grid; grid-template-columns: repeat(12, 1fr); gap: 14px; }
+.panel { border: 3px solid #0b0b0b; }</code></pre>
+      <h2>Screentone and speed lines</h2>
+      <p>Screentone is a dot pattern: one <code>radial-gradient</code>, repeated every 6px. Fading it out with a mask gives the soft gray gradients you see in print.</p>
+      <p>The speed lines behind the avatar are two <code>repeating-conic-gradient</code>s with different spacing, masked so the middle stays clean. No images, no canvas.</p>
+      <blockquote>Two colors force every choice to matter.</blockquote>
+      <h2>Writing new entries</h2>
+      <p>Copy a file in <code>/posts</code>, change the text, then add one line to <code>data.js</code>. That is the whole CMS.</p>
+    </div>
+    <nav class="post-nav" id="post-nav" aria-label="More entries"></nav>
+  </article>
+</main>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/sound.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

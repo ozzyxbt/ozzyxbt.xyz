@@ -3,80 +3,69 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ozzyxbt · cyberspace save file</title>
-<meta name="description" content="ozzyxbt's corner of cyberspace: portfolio, log and pixel playground.">
-<meta name="theme-color" content="#06050d">
+<title>ozzyxbt · web3 engineer</title>
+<meta name="description" content="Ozzy (ozzyxbt): Web3 full-stack, smart contract and on-chain data engineer in Istanbul. Works and log.">
+<meta name="theme-color" content="#fbfaf6">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ozzyxbt · cyberspace save file">
-<meta property="og:description" content="ozzyxbt's corner of cyberspace: portfolio, log and pixel playground.">
+<meta property="og:title" content="ozzyxbt · web3 engineer">
+<meta property="og:description" content="Web3 full-stack, smart contract and on-chain data engineer. Works and log.">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./assets/css/style.css">
 </head>
 <body data-page="home" data-root=".">
-<canvas id="bg" aria-hidden="true"></canvas>
-<main id="main">
-  <section class="hero" aria-label="Avatar">
-    <div class="avatar beach" id="avatar" role="button" tabindex="0" aria-label="Poke the avatar">
-      <canvas data-sprite="trainer" aria-hidden="true"></canvas>
-      <span class="tag">ONLINE</span>
+<main class="wrap">
+  <section class="page hero" aria-label="Intro">
+    <div class="panel p-avatar">
+      <button class="avatar" id="avatar" type="button" aria-label="Poke Ozzy">
+        <img src="./assets/ozzy.svg" alt="Ozzy, a turtle in cat-eye sunglasses" width="240" height="240">
+      </button>
+      <span class="sfx sfx-don" lang="ja" aria-hidden="true">ドン</span>
+      <span class="sfx sfx-pop" lang="ja" aria-hidden="true">ピシッ</span>
     </div>
-    <div class="plate">
-      <div class="plate-top"><span id="pname">OZZY</span><span class="lv">Lv<b id="lv">27</b></span></div>
-      <div class="stat"><b>HP</b><span class="bar"><i id="hpbar"></i></span></div>
-      <div class="stat"><b>EXP</b><span class="bar exp"><i id="expbar"></i></span></div>
+
+    <div class="panel p-title tone-fade">
+      <span class="vkana" lang="ja" aria-hidden="true">オジー</span>
+      <h1>OZZY</h1>
+      <p class="role">Web3 engineer <i>/</i> Istanbul</p>
     </div>
-  </section>
 
-  <div class="dialog" id="intro" tabindex="0" role="button" aria-label="Dialog. Press Enter for the next line">
-    <p class="txt" aria-live="polite"></p>
-    <span class="count"></span>
-    <span class="next" aria-hidden="true">▼</span>
-  </div>
-
-  <section class="win">
-    <header class="win-title"><span>TRAINER CARD</span><span class="glyph" data-cipher="trainer card"></span><span class="dots"><i></i><i></i><i></i></span></header>
-    <div class="win-body">
-      <div class="tc">
-        <div class="tc-rows" id="tc-rows"></div>
-        <div class="tc-photo beach"><canvas data-sprite="trainer" aria-hidden="true"></canvas></div>
-      </div>
-      <p class="tc-about" id="tc-about"></p>
-      <div class="badge-case" id="badges" aria-label="Skill badges"></div>
+    <div class="panel p-bubble">
+      <button class="bubble" id="bubble" type="button" aria-label="Next line">
+        <svg class="tail" viewBox="0 0 40 34" aria-hidden="true"><path d="M40,4 L1,30 L40,20"/></svg>
+        <p class="txt" aria-live="polite"></p>
+        <span class="meta"><span class="count"></span><span class="next" aria-hidden="true">▼</span></span>
+      </button>
     </div>
   </section>
 
-  <hr class="divider">
-
-  <section class="win">
-    <header class="win-title alt"><span>AESTHETICS</span><span class="glyph" data-cipher="aesthetics"></span></header>
-    <div class="win-body">
-      <div class="player">
-        <button class="btn dark" id="bgm-btn" type="button" aria-label="Play music">►</button>
-        <div class="meta">
-          <small id="bgm-state">PAUSED</small>
-          <div class="marquee"><span>ROUTE 0x · NEON NIGHT DRIVE · synthesized live in your browser · loop forever</span></div>
-        </div>
-        <canvas id="viz" class="pixel" width="32" height="10" aria-hidden="true"></canvas>
-      </div>
-      <p>This site borrows from handheld-RPG menus, hand-placed pixel art and rain-soaked neon cityscapes: a save file from an alternate 2003 where every handheld shipped with a full node.</p>
-      <p>Every sprite here is drawn from a string of characters. Every note of the BGM is synthesized live by your browser. No samples, no frameworks, no trackers. Just you, the grid, and a blinking cursor.</p>
+  <div class="chap rv"><span class="no">第1話</span><h2>Profile</h2><span class="ja" lang="ja">人物</span></div>
+  <section class="page">
+    <div class="panel p-file rv">
+      <p id="about"></p>
+      <div class="stack" id="skills"></div>
+      <dl class="file" id="file"></dl>
+    </div>
+    <div class="panel p-stats rv">
+      <h3>POWER CHART <span lang="ja">能力</span></h3>
+      <div id="radar"></div>
     </div>
   </section>
 
-  <section class="win">
-    <header class="win-title"><span>LATEST LOG</span><span class="glyph" data-cipher="latest log"></span><span class="dots"><i></i><i></i><i></i></span></header>
-    <div class="win-body">
-      <ul class="loglist" id="latest"></ul>
-      <div class="more"><a class="btn" href="log.html">ALL ENTRIES ►</a></div>
-    </div>
+  <div class="chap rv" id="works"><span class="no">第2話</span><h2>Works</h2><span class="ja" lang="ja">作品</span></div>
+  <section class="page" id="works-grid"></section>
+
+  <div class="chap rv"><span class="no">第3話</span><h2>Log</h2><span class="ja" lang="ja">日誌</span></div>
+  <section class="rv">
+    <ul class="loglist" id="latest"></ul>
+    <div class="more"><a class="btn" href="./log.html">All entries →</a></div>
   </section>
 </main>
 <script src="./assets/js/data.js"></script>
-<script src="./assets/js/sprites.js"></script>
+<script src="./assets/js/sound.js"></script>
 <script src="./assets/js/main.js"></script>
 </body>
 </html>

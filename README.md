@@ -1,18 +1,18 @@
 # ozzyxbt.xyz
 
-Cybercore × el konsolu RPG menüleri × pixel art kişisel site. Framework yok, build adımı yok: düz HTML/CSS/JS.
+Siyah beyaz manga tarzı kişisel site: paneller, screentone, hız çizgileri, konuşma balonları. Framework yok, build adımı yok: düz HTML/CSS/JS.
 
 ## Yapı
 
 ```
-index.html            Ana sayfa: avatar, diyalog kutusu, TRAINER CARD, BGM, son yazılar
-party.html            Projeler (PARTY menüsü + SUMMARY)
-log.html              Blog listesi (dex tarzı)
+index.html            Ana sayfa: avatar, konuşma balonu, profil + güç grafiği, yetenekler, projeler, son yazılar
+log.html              Blog listesi
 posts/*.html          Blog yazıları
-assets/js/data.js     ← TÜM İÇERİK BURADA (profil, rozetler, projeler, yazılar, linkler)
-assets/js/sprites.js  Pixel sprite'lar (string'lerden çiziliyor)
-assets/js/main.js     Arka plan, şifreli başlıklar, sayfalar, chiptune, boot ekranı, savaş easter egg'i
+assets/js/data.js     ← TÜM İÇERİK BURADA (profil, güç grafiği notları, yetenekler, projeler, yazılar, linkler)
+assets/js/main.js     Header/footer, konuşma balonu, güç grafiği, sayfaların doldurulması
+assets/js/sound.js    Sakin arka plan müziği + balon/avatar sesleri + ses düğmesi (Web Audio, dosya yok)
 assets/css/style.css  Tüm stiller
+assets/ozzy.svg       Mürekkep çizimi avatar (favicon.svg de bundan)
 CNAME                 GitHub Pages için alan adı
 ```
 
@@ -33,11 +33,11 @@ Sonra http://localhost:8787 adresini aç.
 ## Yayınlama (ozzyxbt.xyz)
 
 **GitHub Pages:** repoya pushla → Settings → Pages → branch: `main` / root. `CNAME` dosyası zaten hazır.
-DNS: `A` kayıtları `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`; `www` için `CNAME` → `<kullanıcı>.github.io`.
+DNS: `A` kayıtları `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`; `www` için `CNAME` → `ozzyxbt.github.io`.
 
 **Vercel / Netlify / Cloudflare Pages:** klasörü statik site olarak içe aktar (build komutu yok, output dir `.`), sonra panelden alan adını ekle.
 
-## Easter egg'ler
+## Küçük detaylar
 
 - Avatara tıkla.
-- Sayfanın altındaki uzun çimenlere tıkla ya da Konami kodunu gir (↑↑↓↓←→←→BA).
+- Müzik ilk tıklamada başlar (tarayıcılar sesi ancak bir etkileşimden sonra açabiliyor). Sağ alttaki düğme sesi kapatır, tercih hatırlanır.

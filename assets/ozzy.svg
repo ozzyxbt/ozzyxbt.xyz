@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Ozzy: a turtle in cat-eye sunglasses, drawn in ink">
+  <defs>
+    <pattern id="tone" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <circle cx="2.5" cy="2.5" r="1.15" fill="#0a0a0a"/>
+    </pattern>
+    <pattern id="tone-dark" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <circle cx="2" cy="2" r="1.35" fill="#0a0a0a"/>
+    </pattern>
+    <mask id="head-shade">
+      <ellipse cx="120" cy="100" rx="84" ry="78" fill="#fff"/>
+      <ellipse cx="104" cy="86" rx="84" ry="78" fill="#000"/>
+    </mask>
+    <clipPath id="body-clip">
+      <path d="M34,240 C38,202 66,178 120,178 C174,178 202,202 206,240 Z"/>
+    </clipPath>
+    <clipPath id="belly-clip">
+      <path d="M72,240 C76,208 94,192 120,192 C146,192 164,208 168,240 Z"/>
+    </clipPath>
+    <clipPath id="lens-l">
+      <path id="lens-l-path" d="M20,54 L50,75 L104,81 C112,82 115,88 114,94 C111,110 99,119 80,119 C60,119 44,109 36,93 C30,81 25,68 20,54 Z"/>
+    </clipPath>
+    <clipPath id="lens-r">
+      <path id="lens-r-path" d="M220,54 L190,75 L136,81 C128,82 125,88 126,94 C129,110 141,119 160,119 C180,119 196,109 204,93 C210,81 215,68 220,54 Z"/>
+    </clipPath>
+  </defs>
+
+  <g stroke="#0a0a0a" stroke-linejoin="round" stroke-linecap="round">
+    <!-- shell behind the shoulders -->
+    <path d="M2,240 C6,196 42,166 120,164 C198,166 234,196 238,240 Z" fill="url(#tone-dark)" stroke-width="4"/>
+    <path d="M14,240 C18,204 48,180 84,172" fill="none" stroke-width="2"/>
+    <path d="M226,240 C222,204 192,180 156,172" fill="none" stroke-width="2"/>
+
+    <!-- body + belly plate -->
+    <path d="M34,240 C38,202 66,178 120,178 C174,178 202,202 206,240 Z" fill="#fff" stroke-width="4"/>
+    <g clip-path="url(#body-clip)">
+      <ellipse cx="120" cy="180" rx="70" ry="16" fill="url(#tone)" stroke="none"/>
+    </g>
+    <path d="M72,240 C76,208 94,192 120,192 C146,192 164,208 168,240" fill="#fff" stroke-width="3"/>
+    <g clip-path="url(#belly-clip)" fill="none" stroke-width="2.5">
+      <path d="M60,214 L180,214"/>
+      <path d="M60,232 L180,232"/>
+      <path d="M120,192 L120,240"/>
+    </g>
+
+    <!-- head -->
+    <ellipse cx="120" cy="100" rx="84" ry="78" fill="#fff" stroke-width="4.5"/>
+    <rect x="30" y="16" width="180" height="170" fill="url(#tone)" stroke="none" mask="url(#head-shade)"/>
+    <ellipse cx="120" cy="100" rx="84" ry="78" fill="none" stroke-width="4.5"/>
+    <!-- gloss line on the crown -->
+    <path d="M62,52 Q84,32 112,28" fill="none" stroke-width="2.5"/>
+    <path d="M58,62 Q61,58 64,55" fill="none" stroke-width="2.5"/>
+
+    <!-- cat-eye shades -->
+    <use href="#lens-l-path" fill="#0a0a0a" stroke-width="4"/>
+    <use href="#lens-r-path" fill="#0a0a0a" stroke-width="4"/>
+    <path d="M112,89 Q120,84 128,89" fill="none" stroke-width="7"/>
+    <g clip-path="url(#lens-l)" fill="#fff" stroke="none">
+      <path d="M54,116 L74,80 L84,80 L64,118 Z"/>
+      <path d="M72,120 L92,82 L96,82 L76,120 Z"/>
+    </g>
+    <g clip-path="url(#lens-r)" fill="#fff" stroke="none">
+      <path d="M150,118 L170,80 L178,80 L158,120 Z"/>
+    </g>
+    <!-- sparkle off the right tip -->
+    <path d="M229,30 L231,40 L240,42 L231,44 L229,54 L227,44 L218,42 L227,40 Z" fill="#fff" stroke-width="2"/>
+
+    <!-- nostrils + smirk -->
+    <ellipse cx="111" cy="127" rx="1.8" ry="2.6" fill="#0a0a0a" stroke="none"/>
+    <ellipse cx="129" cy="127" rx="1.8" ry="2.6" fill="#0a0a0a" stroke="none"/>
+    <path d="M98,147 C114,152 134,150 151,137" fill="none" stroke-width="4"/>
+    <path d="M146,132 L155,141" fill="none" stroke-width="3"/>
+  </g>
+</svg>

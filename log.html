@@ -3,32 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LOG · ozzyxbt</title>
-<meta name="description" content="Notes on crypto, onchain systems and building things.">
-<meta name="theme-color" content="#06050d">
+<title>Log · ozzyxbt</title>
+<meta name="description" content="Notes on onchain systems, trading tech and build logs.">
+<meta name="theme-color" content="#fbfaf6">
 <meta property="og:type" content="website">
-<meta property="og:title" content="LOG · ozzyxbt">
-<meta property="og:description" content="Notes on crypto, onchain systems and building things.">
+<meta property="og:title" content="Log · ozzyxbt">
+<meta property="og:description" content="Notes on onchain systems, trading tech and build logs.">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./assets/css/style.css">
 </head>
 <body data-page="log" data-root=".">
-<canvas id="bg" aria-hidden="true"></canvas>
-<main id="main">
-  <section class="win">
-    <header class="win-title"><span>LOG</span><span class="glyph" data-cipher="log"></span><span style="margin-left:auto;color:var(--y)" id="log-count"></span></header>
-    <div class="dex">
-      <div class="dex-screen" id="dex-screen" aria-live="polite"></div>
-      <ul class="dex-list" id="dex-list"></ul>
-    </div>
+<main class="wrap">
+  <section class="page">
+    <header class="panel p-head tone-fade">
+      <span class="vkana" lang="ja" aria-hidden="true">日誌</span>
+      <h1>LOG</h1>
+      <p id="log-count"></p>
+    </header>
   </section>
+  <div class="chap rv"><span class="no">INDEX</span><h2>All entries</h2><span class="ja" lang="ja">目次</span></div>
+  <ul class="loglist rv" id="log-list"></ul>
 </main>
 <script src="./assets/js/data.js"></script>
-<script src="./assets/js/sprites.js"></script>
+<script src="./assets/js/sound.js"></script>
 <script src="./assets/js/main.js"></script>
 </body>
 </html>
