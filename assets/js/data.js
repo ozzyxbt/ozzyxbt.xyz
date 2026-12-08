@@ -21,7 +21,7 @@ window.SITE = {
 
   // Speech bubble on the home page (click / Enter to advance)
   intro: [
-    "Yo. I'm Ozzy.",
+    "Yo. I'm Ozan, but online I go by Ozzy.",
     "Web3 full-stack, smart contract and on-chain data engineer, based in Istanbul.",
     "Right now I'm building DUEL.PERP: 1v1 perp trading duels on Hyperliquid.",
     "Everything else is in WORKS and the LOG. Scroll on.",
